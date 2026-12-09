@@ -1,0 +1,77 @@
+/* 🌌 Background */
+.scanner-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* 📦 Card */
+.scanner-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* 🎯 Title */
+.scanner-card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* 📷 Scanner box */
+#reader {
+  margin: 10px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  min-height: 320px;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#reader video {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 🔔 Result */
+.scan-result {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* ✅ Success */
+.scan-result.success {
+  background: #d4edda;
+  color: #155724;
+}
+
+/* ❌ Error */
+.scan-result.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* 📱 Mobile */
+@media (max-width: 500px) {
+  .scanner-card {
+    padding: 15px;
+  }
+}

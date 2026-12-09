@@ -1,0 +1,153 @@
+/* Container */
+.outpass-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 100%);
+  padding: 32px 16px;
+}
+
+.outpass-box {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 25px 45px rgba(15, 23, 42, 0.08);
+  border-radius: 24px;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  width: min(100%, 760px);
+}
+
+/* Card */
+.outpass-card {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 30px;
+  width: 400px;
+  max-width: 90%;
+  border-radius: 20px;
+  box-shadow: 0 18px 30px rgba(15, 23, 42, 0.08);
+  text-align: left;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.outpass-card h3 {
+  margin: 0 0 0.8rem;
+  font-size: 1.35rem;
+}
+
+/* Title */
+.outpass-card h2,
+.outpass-box h2 {
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.outpass-box label,
+.outpass-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.outpass-box input,
+.outpass-box textarea,
+.outpass-box select,
+.outpass-card input,
+.outpass-card textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #f8fafc;
+  color: #0f172a;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.outpass-box input:focus,
+.outpass-box textarea:focus,
+.outpass-box select:focus,
+.outpass-card input:focus,
+.outpass-card textarea:focus {
+  outline: 2px solid rgba(59, 130, 246, 0.2);
+  border-color: #3b82f6;
+}
+
+/* Textarea */
+.outpass-box textarea,
+.outpass-card textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-grid label:last-of-type,
+.form-grid label[style*="gridColumn"] {
+  grid-column: 1 / -1;
+}
+
+.submit-btn,
+.secondary-btn,
+.outpass-card button {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-btn,
+.outpass-card button {
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  box-shadow: 0 14px 22px rgba(37, 99, 235, 0.2);
+}
+
+.secondary-btn {
+  padding: 12px 18px;
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.submit-btn:hover,
+.secondary-btn:hover,
+.outpass-card button:hover {
+  transform: translateY(-1px);
+}
+
+/* Message */
+.msg {
+  margin-top: 10px;
+}
+
+/* Status colors */
+.outpass-card p b {
+  color: #0f172a;
+}
+
+.outpass-card p {
+  margin: 0.45rem 0;
+  color: #475569;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .outpass-card {
+    padding: 20px;
+  }
+
+  .outpass-box {
+    padding: 20px 14px;
+  }
+}

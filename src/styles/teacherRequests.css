@@ -1,0 +1,118 @@
+/* ===== Container ===== */
+.teacher-container {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Title ===== */
+.teacher-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+/* ===== Grid ===== */
+.request-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ===== Card ===== */
+.request-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.request-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Text ===== */
+.request-card h3 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.request-card p {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #475569;
+}
+
+/* ===== Buttons Container ===== */
+.request-card div {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ===== Approve Button ===== */
+.request-card button:first-child {
+  background: #22c55e;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.request-card button:first-child:hover {
+  background: #16a34a;
+}
+
+/* ===== Reject Button ===== */
+.request-card button:last-child {
+  background: #ef4444;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.request-card button:last-child:hover {
+  background: #dc2626;
+}
+
+/* ===== No Requests Message ===== */
+.teacher-container p {
+  text-align: center;
+  color: #64748b;
+}
+
+/* ===== Responsive ===== */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .request-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .request-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .request-card {
+    padding: 15px;
+  }
+
+  .request-card div {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .request-card button {
+    width: 100%;
+  }
+}
